@@ -1,0 +1,5 @@
+For the KU community who want to conduct surveys and polls open to the community, and who may wish to specify starting/ending dates for the survey or poll.
+The KU-POLLS is an easy-to-use web application that has the ability to submit a choice on poll items and user can view or modify choice any time during the polling period. Unlike Google Forms and SurveyMonkey, but they all have limitations or unwanted features. Google Forms is clumsy and a returning visitor cannot see his previously submitted choices, but he can submit new choices if the form settings are set to allow it. Google Forms do not have a setting for automatic start and end date; the form creator must manually enable/disable responses.
+SurveyMonkey has limits on free forms, including the number of survey items and a number of responses.
+
+Our product has a simple procedure for creating polls, and allows everyone to see the results of a poll or survey.
