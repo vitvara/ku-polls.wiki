@@ -6,3 +6,4 @@ Welcome to the ku-polls wiki!
 
 ## Plan
 - [[Iteration 1 Plan]]
+- [[Iteration 2 Plan]]
